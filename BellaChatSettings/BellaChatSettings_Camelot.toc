@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Bella's Chat Settings
+## Notes: Configure, save and restore your chat profile on demand.
+## Version: 3.4.3
+## SavedVariables: BellaChatSettingsDB
+## OptionalDeps: BellaChatSetup
+## IconTexture: Interface\AddOns\BellaChatSettings\Icon.tga
+BellaChatSettings.lua
+Options.lua
